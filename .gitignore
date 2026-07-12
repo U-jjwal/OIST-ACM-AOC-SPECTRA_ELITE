@@ -22,3 +22,4 @@ Thumbs.db
 # Vector DB
 data/
 backend/data/lancedb/
+backend/lancedb_data/
